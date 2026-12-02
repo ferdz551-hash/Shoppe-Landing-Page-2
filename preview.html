@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferdz Finds | Shopee Deals</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f6f6f6;color:#292929}
+header{background:#ee4d2d;color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:24px;font-weight:bold}
+nav a{color:white;text-decoration:none;margin-left:15px;font-size:14px}
+.hero{background:linear-gradient(120deg,#ee4d2d,#ff8b43);color:white;padding:55px 7%;text-align:center}
+.hero h1{font-size:36px;margin:0 0 12px}
+.hero p{font-size:17px}
+.cta{display:inline-block;background:white;color:#ee4d2d;padding:13px 25px;border-radius:25px;text-decoration:none;font-weight:bold;margin-top:12px}
+.container{max-width:1100px;margin:auto;padding:28px 18px}
+.section-title{text-align:center;margin-bottom:25px}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.category{background:white;padding:22px 8px;text-align:center;border-radius:12px;font-weight:bold}
+.category span{display:block;font-size:30px;margin-bottom:8px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #00000010}
+.product img{width:100%;height:190px;object-fit:cover;background:#eee}
+.details{padding:15px}
+.details h3{font-size:16px;margin:0 0 9px}
+.price{color:#ee4d2d;font-size:19px;font-weight:bold}
+.buy{display:block;background:#ee4d2d;color:white;text-align:center;padding:12px;text-decoration:none;border-radius:7px;margin-top:12px;font-weight:bold}
+.tag{font-size:11px;color:#ee4d2d;background:#fff0eb;padding:5px 8px;border-radius:5px}
+.banner{background:#fff1e9;padding:28px;text-align:center;border-radius:12px;margin-top:30px}
+footer{background:#292929;color:white;text-align:center;padding:25px 15px;font-size:13px}
+@media(max-width:650px){
+.hero h1{font-size:28px}
+.categories{grid-template-columns:repeat(2,1fr)}
+.products{grid-template-columns:repeat(2,1fr);gap:10px}
+.product img{height:145px}
+.details{padding:10px}
+.details h3{font-size:14px}
+nav{width:100%}
+nav a{margin:0 12px 0 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">🛍️ Ferdz Finds</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#products">Top Picks</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1>Discover Amazing Shopee Finds!</h1>
+ <p>Smart shopping starts here. Discover affordable finds, trending products and daily deals.</p>
+ <a class="cta" href="#products">SHOP MY TOP PICKS →</a>
+</section>
+
+<main class="container">
+ <section id="categories">
+  <h2 class="section-title">🛍️ Shop by Category</h2>
+  <div class="categories">
+   <div class="category"><span>👶</span>Baby Essentials</div>
+   <div class="category"><span>📱</span>Gadgets</div>
+   <div class="category"><span>🏠</span>Home Finds</div>
+   <div class="category"><span>✨</span>Daily Deals</div>
+  </div>
+ </section>
+
+ <section id="products" style="margin-top:40px">
+  <h2 class="section-title">🔥 My Recommended Products</h2>
+  <div class="products">
+
+   <article class="product">
+    <img src="https://placehold.co/400x400?text=Baby+Essentials" alt="Baby essentials">
+    <div class="details">
+     <span class="tag">BEST PICK</span>
+     <h3>Baby Essentials</h3>
+     <p>Useful everyday baby finds.</p>
+     <div class="price">Check Price</div>
+     <a class="buy" href="YOUR_SHOPEE_AFFILIATE_LINK_1" target="_blank">BUY ON SHOPEE</a>
+    </div>
+   </article>
+
+   <article class="product">
+    <img src="https://placehold.co/400x400?text=Gadgets" alt="Useful gadgets">
+    <div class="details">
+     <span class="tag">TRENDING</span>
+     <h3>Must-Have Gadgets</h3>
+     <p>Smart and affordable gadgets.</p>
+     <div class="price">Check Price</div>
+     <a class="buy" href="YOUR_SHOPEE_AFFILIATE_LINK_2" target="_blank">BUY ON SHOPEE</a>
+    </div>
+   </article>
+
+   <article class="product">
+    <img src="https://placehold.co/400x400?text=Home+Finds" alt="Home finds">
+    <div class="details">
+     <span class="tag">POPULAR</span>
+     <h3>Home Finds</h3>
+     <p>Practical products for your home.</p>
+     <div class="price">Check Price</div>
+     <a class="buy" href="YOUR_SHOPEE_AFFILIATE_LINK_3" target="_blank">BUY ON SHOPEE</a>
+    </div>
+   </article>
+
+   <article class="product">
+    <img src="https://placehold.co/400x400?text=Daily+Deals" alt="Daily deals">
+    <div class="details">
+     <span class="tag">BUDGET FINDS</span>
+     <h3>Affordable Daily Finds</h3>
+     <p>Great finds without overspending.</p>
+     <div class="price">Check Price</div>
+     <a class="buy" href="YOUR_SHOPEE_AFFILIATE_LINK_4" target="_blank">BUY ON SHOPEE</a>
+    </div>
+   </article>
+
+  </div>
+ </section>
+
+ <div class="banner">
+  <h2>💖 Love a Product?</h2>
+  <p>Click the shopping button and check it out on Shopee!</p>
+  <a class="cta" href="#products">EXPLORE PRODUCTS</a>
+ </div>
+</main>
+
+<footer>
+ <h3>Ferdz Finds 🛍️</h3>
+ <p>Discover. Shop. Save.</p>
+ <p>Affiliate Disclosure: As a Shopee affiliate, I may earn a commission from qualifying purchases made through my links, at no additional cost to you.</p>
+ <p>© 2026 Ferdz Finds. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
